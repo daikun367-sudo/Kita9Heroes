@@ -222,6 +222,20 @@
   .credits dt { font-family: var(--pixel); color: var(--gold); }
   .credits dd { margin: 0; min-width: 0; }
 
+  .form-btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: var(--pixel); font-size: 22px; text-decoration: none;
+    color: var(--ink); background: #fff;
+    border: 4px solid var(--ink); border-radius: 6px;
+    padding: 10px 30px; box-shadow: 0 6px 0 var(--ink);
+    transition: transform .08s, box-shadow .08s, background .15s;
+  }
+  .form-btn:hover { background: var(--sky-light); }
+  .form-btn:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--ink); }
+  .form-btn:focus-visible { outline: 4px solid #2a7fd4; outline-offset: 4px; }
+  .feedback { text-align: center; }
+  .feedback p { margin: 0 0 18px; }
+
   .again { text-align: center; margin: 64px 0 24px; }
 
   footer {
@@ -241,7 +255,7 @@
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .play-btn { transition: none; }
+    .play-btn, .form-btn { transition: none; }
   }
 </style>
 </head>
@@ -351,6 +365,12 @@
       <li>セーブは この ブラウザの <ruby>中<rt>なか</rt></ruby>に のこります。ブラウザの <ruby>履歴<rt>りれき</rt></ruby>を <ruby>消<rt>け</rt></ruby>したときや、シークレットモードでは <ruby>消<rt>き</rt></ruby>えてしまいます。<br>セーブすると でる <b>「ふっかつのじゅもん」</b>を メモして おけば、タイトルから つづきを <ruby>始<rt>はじ</rt></ruby>められます。</li>
       <li>スマホや タブレットでは あそべません。パソコンで あそんでね。</li>
     </ul>
+  </section>
+
+  <section class="feedback">
+    <h2>かんそうを おくる</h2>
+    <p>あそんでくれて ありがとう！ よかったら かんそうを おしえてね。<br>（<ruby>名前<rt>なまえ</rt></ruby>は <ruby>書<rt>か</rt></ruby>かなくて <ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です）</p>
+    <a class="form-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeoo5c1u9gl0MsPRNgRfEIPQi_uyYsLFbvJJCqokJjUfi_IOw/viewform" target="_blank" rel="noopener">✎ かんそうフォームを ひらく</a>
   </section>
 
   <section>
